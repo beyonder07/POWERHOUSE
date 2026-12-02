@@ -75,3 +75,7 @@
 ### 11/30/2026 - TypeScript Generics & Conditional Types
 - Completed learning segment on: *Created comprehensive unit tests for custom helpers and logic paths.*
 - Sandbox action completed: `Refactored config.js for better error boundaries.`
+
+### 12/2/2026 - RESTful API Rate Limiting and Security Headers
+- Completed learning segment on: *Updated package files and verified dependency version parity.*
+- Sandbox action completed: `Refined README stats layout with progress bars.`
